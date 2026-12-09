@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ryouhei.taczprecision.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "tacz_precision.mixins.refmap.json",
+  "mixins": [
+    "EntityKineticBulletAccessor",
+    "EntityKineticBulletMixin",
+    "EntityUtilInvoker",
+    "EntityUtilMixin",
+    "TacHitResultMixin",
+    "WalkAnimationStateAccessor"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
